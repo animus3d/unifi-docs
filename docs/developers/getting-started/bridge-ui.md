@@ -8,7 +8,9 @@ slug: /developers/getting-started/bridge-ui
 The [Puffer UniFi Testnet Bridge](https://testnet-sepolia-unifi-bridge.puffer.fi/) moves ETH between the Sepolia testnet and Puffer UniFi Testnet.
 You need an EOA wallet, such as MetaMask or Rabby, and some ETH on the chain you are bridging from.
 Contract wallets, such as Safe, can't deposit through the bridge app.
-To deposit, you need Sepolia ETH, which you can get from a public Sepolia faucet.
+For a deposit, you need ETH on **Ethereum Sepolia**, not ETH already on Puffer UniFi Testnet.
+If you need test funds, check the network and token in the [Chain.Love](https://eth.chain.love/toolbox/faucets) Ethereum faucet directory.
+Choose Sepolia ETH rather than a test token such as USDC, and leave enough ETH on Sepolia to pay the deposit transaction fee.
 For the network details, see [Network & RPC Endpoints](../reference/rpc-endpoints.md#puffer-unifi-testnet).
 
 | Network                  | Chain ID    | Bridge role |
